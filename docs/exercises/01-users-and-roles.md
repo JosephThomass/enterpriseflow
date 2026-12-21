@@ -19,6 +19,8 @@ Spec: `docs/03-er-diagram.md` tables `users`, `roles`, `user_roles`.
 - `UserRepository.findByEmailIgnoreCase`, `RoleRepository.findByName`.
 
 ## 4. Make the provided tests pass (do not edit them)
+Copy `docs/exercises/01-files/TestApplication.java` to `ef-core/src/test/java/dev/enterpriseflow/core/`
+and `UserRepositoryIT.java` to `ef-core/src/test/java/dev/enterpriseflow/core/auth/`.
 `ef-core/src/test/java/dev/enterpriseflow/core/auth/UserRepositoryIT.java`
 
 Run: `mvn -pl ef-core verify` (Docker Desktop must be running).
