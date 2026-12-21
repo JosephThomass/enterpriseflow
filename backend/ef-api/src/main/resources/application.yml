@@ -1,0 +1,25 @@
+spring:
+  application:
+    name: ef-api
+  threads:
+    virtual:
+      enabled: false   # Java 17 target; virtual threads need 21
+  datasource:
+    url: ${EF_DB_URL:jdbc:postgresql://localhost:5432/enterpriseflow}
+    username: ${POSTGRES_USER:ef}
+    password: ${POSTGRES_PASSWORD:}
+  jpa:
+    open-in-view: false
+    hibernate:
+      ddl-auto: validate
+  flyway:
+    enabled: true
+server:
+  port: ${PORT:8080}
+  error:
+    include-stacktrace: never
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info

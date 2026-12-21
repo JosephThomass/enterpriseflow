@@ -1,0 +1,12 @@
+package dev.enterpriseflow.api;
+
+import org.springframework.boot.SpringApplication;
+import org.springframework.boot.autoconfigure.SpringBootApplication;
+
+@SpringBootApplication(scanBasePackages = "dev.enterpriseflow")
+public class EnterpriseFlowApiApplication {
+
+    public static void main(String[] args) {
+        SpringApplication.run(EnterpriseFlowApiApplication.class, args);
+    }
+}
