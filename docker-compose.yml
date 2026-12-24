@@ -55,7 +55,42 @@ services:
       KAFKA_CLUSTERS_0_NAME: local
       KAFKA_CLUSTERS_0_BOOTSTRAPSERVERS: kafka:29092
 
-  # api, worker and frontend services are added in M2/M6/M9 once their Dockerfiles exist.
+  api:
+    build:
+      context: ./backend
+      args:
+        MODULE: ef-api
+    depends_on:
+      postgres:
+        condition: service_healthy
+    environment:
+      EF_DB_URL: jdbc:postgresql://postgres:5432/${POSTGRES_DB:-enterpriseflow}
+      POSTGRES_USER: ${POSTGRES_USER:-ef}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD}
+      EF_CORS_ALLOWED_ORIGINS: http://localhost:3000
+    ports: ["8080:8080"]
+
+  worker:
+    build:
+      context: ./backend
+      args:
+        MODULE: ef-worker
+    depends_on:
+      api:
+        condition: service_started
+    environment:
+      EF_DB_URL: jdbc:postgresql://postgres:5432/${POSTGRES_DB:-enterpriseflow}
+      POSTGRES_USER: ${POSTGRES_USER:-ef}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD}
+    ports: ["8081:8081"]
+
+  frontend:
+    build:
+      context: ./frontend
+      args:
+        NEXT_PUBLIC_API_URL: http://localhost:8080
+    depends_on: [api]
+    ports: ["3000:80"]
 
 volumes:
   pgdata:

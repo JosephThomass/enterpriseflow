@@ -12,7 +12,8 @@ Legend: ✅ done with test evidence · 🟡 in progress · ⬜ pending. An item 
 | Project structure | ✅ | [05-project-structure.md](05-project-structure.md) |
 | Milestones | ✅ | [06-milestones.md](06-milestones.md) |
 | GCP cost estimate | ✅ | [07-gcp-cost-estimate.md](07-gcp-cost-estimate.md) |
-| Repo scaffold builds (M0) | 🟡 | `mvn verify` locally; CI once pushed |
+| Repo scaffold builds (M0) | 🟡 | Joseph ran `mvn verify` → BUILD SUCCESS (22 Dec) |
+| Runnable baseline: api + worker + dashboard in Docker Compose | 🟡 | frontend build verified; backend to be verified with `docker compose up --build` |
 
 ## Modules
 | Area | IDs | Status |

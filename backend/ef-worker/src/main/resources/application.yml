@@ -11,7 +11,7 @@ spring:
   jpa:
     open-in-view: false
     hibernate:
-      ddl-auto: validate
+      ddl-auto: none   # ef-api owns and validates the schema
   flyway:
     enabled: false   # only ef-api runs migrations
 server:
