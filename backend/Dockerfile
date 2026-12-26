@@ -17,7 +17,7 @@ RUN mvn -B -ntp -pl ${MODULE} -am package -DskipTests
 # ---- runtime stage: small JRE image, non-root user ----
 FROM eclipse-temurin:17-jre
 ARG MODULE=ef-api
-RUN useradd --system --no-create-home app
+RUN useradd --system --no-create-home app && mkdir -p /data/uploads && chown app /data/uploads
 WORKDIR /app
 COPY --from=build /src/${MODULE}/target/${MODULE}-*.jar app.jar
 USER app

@@ -1,0 +1,12 @@
+{
+  "invoiceNumber": "INV-2026-WRONG-TOTAL",
+  "invoiceDate": "2026-12-02",
+  "dueDate": "2026-12-31",
+  "currency": "INR",
+  "supplier": { "name": "Acme Supplies Pvt Ltd", "taxId": "32AAACA1234A1Z5", "email": "billing@acme.example" },
+  "customer": { "name": "Kerala Traders", "taxId": "32BBBCB5678B1Z2" },
+  "lineItems": [ { "description": "Hex nuts", "quantity": 10, "unitPrice": 2.00, "taxRate": 18 } ],
+  "subtotal": 20.00,
+  "taxAmount": 3.60,
+  "totalAmount": 30.00
+}

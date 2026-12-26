@@ -223,7 +223,7 @@ erDiagram
         uuid entity_id
         jsonb before_state
         jsonb after_state
-        inet ip_address
+        varchar ip_address
         uuid correlation_id
         timestamptz occurred_at
     }

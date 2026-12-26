@@ -1,9 +1,6 @@
 spring:
   application:
     name: ef-worker
-  threads:
-    virtual:
-      enabled: false   # Java 17 target; virtual threads need 21
   datasource:
     url: ${EF_DB_URL:jdbc:postgresql://localhost:5432/enterpriseflow}
     username: ${POSTGRES_USER:ef}
@@ -13,7 +10,14 @@ spring:
     hibernate:
       ddl-auto: none   # ef-api owns and validates the schema
   flyway:
-    enabled: false   # only ef-api runs migrations
+    enabled: false     # only ef-api runs migrations
+  kafka:
+    bootstrap-servers: ${KAFKA_BOOTSTRAP_SERVERS:localhost:9092}
+    consumer:
+      auto-offset-reset: earliest
+      enable-auto-commit: false
+    listener:
+      ack-mode: record
 server:
   port: ${PORT:8081}
   error:
@@ -23,3 +27,15 @@ management:
     web:
       exposure:
         include: health,info
+ef:
+  messaging:
+    provider: ${EF_MESSAGING_PROVIDER:kafka}
+    topic: invoice-processing
+  processing:
+    max-retries: 5
+    initial-backoff: 2s
+    max-backoff: 5m
+    stale-processing-timeout: 5m
+  demo:
+    # Supplier tax IDs that fail transiently on their first two attempts (retry demo). Empty = off.
+    transient-failure-tax-ids: ${EF_DEMO_TRANSIENT_TAX_IDS:}

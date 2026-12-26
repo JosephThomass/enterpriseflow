@@ -1,0 +1,5 @@
+invoiceNumber,invoiceDate,dueDate,currency,supplierName,supplierTaxId,supplierEmail,customerName,customerTaxId,lineDescription,quantity,unitPrice,taxRate,subtotal,taxAmount,totalAmount
+CSV-1001,2026-12-01,2026-12-31,INR,Acme Supplies Pvt Ltd,32AAACA1234A1Z5,billing@acme.example,Kerala Traders,32BBBCB5678B1Z2,Steel bolts M8,100,12.50,18,1450.00,261.00,1711.00
+CSV-1001,2026-12-01,2026-12-31,INR,Acme Supplies Pvt Ltd,32AAACA1234A1Z5,billing@acme.example,Kerala Traders,32BBBCB5678B1Z2,Hex nuts M8,100,2.00,18,1450.00,261.00,1711.00
+CSV-1002,2026-12-03,2027-01-02,INR,Malabar Packaging,32CCCCM9012C1Z8,accounts@malabar.example,Kerala Traders,32BBBCB5678B1Z2,Cardboard boxes,500,8.00,12,4000.00,480.00,4480.00
+CSV-1003,2026-12-05,2027-01-04,USD,Global Tools Inc,27DDDDG3456D1Z1,ar@globaltools.example,Kerala Traders,32BBBCB5678B1Z2,Torque wrench,2,150.00,18,300.00,54.00,354.00

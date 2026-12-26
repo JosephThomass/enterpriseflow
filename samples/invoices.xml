@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<invoices>
+  <invoice>
+    <invoiceNumber>XML-3001</invoiceNumber>
+    <invoiceDate>2026-12-06</invoiceDate>
+    <dueDate>2027-01-05</dueDate>
+    <currency>INR</currency>
+    <supplier><name>Acme Supplies Pvt Ltd</name><taxId>32AAACA1234A1Z5</taxId><email>billing@acme.example</email></supplier>
+    <customer><name>Kerala Traders</name><taxId>32BBBCB5678B1Z2</taxId></customer>
+    <lineItems>
+      <lineItem><description>Safety gloves</description><quantity>50</quantity><unitPrice>40.00</unitPrice><taxRate>12</taxRate></lineItem>
+      <lineItem><description>Safety goggles</description><quantity>20</quantity><unitPrice>75.00</unitPrice><taxRate>12</taxRate></lineItem>
+    </lineItems>
+    <subtotal>3500.00</subtotal>
+    <taxAmount>420.00</taxAmount>
+    <totalAmount>3920.00</totalAmount>
+  </invoice>
+  <invoice>
+    <invoiceNumber>XML-3002</invoiceNumber>
+    <invoiceDate>2026-12-07</invoiceDate>
+    <dueDate>2027-01-06</dueDate>
+    <currency>INR</currency>
+    <supplier><name>Malabar Packaging</name><taxId>32CCCCM9012C1Z8</taxId><email>accounts@malabar.example</email></supplier>
+    <customer><name>Kerala Traders</name><taxId>32BBBCB5678B1Z2</taxId></customer>
+    <lineItems>
+      <lineItem><description>Bubble wrap roll</description><quantity>10</quantity><unitPrice>250.00</unitPrice><taxRate>18</taxRate></lineItem>
+    </lineItems>
+    <subtotal>2500.00</subtotal>
+    <taxAmount>450.00</taxAmount>
+    <totalAmount>2950.00</totalAmount>
+  </invoice>
+</invoices>

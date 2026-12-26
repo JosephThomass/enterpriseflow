@@ -1,0 +1,12 @@
+{
+  "invoiceNumber": "INV-2026-000124",
+  "invoiceDate": "2026-12-02",
+  "dueDate": "2026-12-31",
+  "currency": "INR",
+  "supplier": { "name": "Acme Supplies Pvt Ltd", "taxId": "32AAACA1234A1Z5", "email": "billing@acme.example" },
+  "customer": { "name": "Kerala Traders", "taxId": "32BBBCB5678B1Z2" },
+  "lineItems": [ { "description": "Steel bolts M8", "quantity": 100, "unitPrice": 12.50, "taxRate": 18 } ],
+  "subtotal": 1250.00,
+  "taxAmount": 225.00,
+  "totalAmount": 1475.00
+}

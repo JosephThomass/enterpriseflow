@@ -1,0 +1,12 @@
+{
+  "invoiceNumber": "INV-2026-RETRY-001",
+  "invoiceDate": "2026-12-04",
+  "dueDate": "2027-01-03",
+  "currency": "INR",
+  "supplier": { "name": "Flaky Registry Supplier", "taxId": "32RETRY0000R1Z5", "email": "ar@flaky.example" },
+  "customer": { "name": "Kerala Traders", "taxId": "32BBBCB5678B1Z2" },
+  "lineItems": [ { "description": "Pallets", "quantity": 4, "unitPrice": 500.00, "taxRate": 12 } ],
+  "subtotal": 2000.00,
+  "taxAmount": 240.00,
+  "totalAmount": 2240.00
+}

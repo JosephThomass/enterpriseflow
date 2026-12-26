@@ -14,6 +14,22 @@ spring:
       ddl-auto: validate
   flyway:
     enabled: true
+  kafka:
+    bootstrap-servers: ${KAFKA_BOOTSTRAP_SERVERS:localhost:9092}
+    producer:
+      acks: all
+  servlet:
+    multipart:
+      max-file-size: 5MB
+      max-request-size: 6MB
+  data:
+    redis:
+      host: ${REDIS_HOST:localhost}
+      port: ${REDIS_PORT:6379}
+      timeout: 500ms
+    web:
+      pageable:
+        max-page-size: 100
 server:
   port: ${PORT:8080}
   error:
@@ -26,3 +42,29 @@ management:
 ef:
   cors:
     allowed-origins: ${EF_CORS_ALLOWED_ORIGINS:http://localhost:3000}
+  jwt:
+    secret: ${EF_JWT_SECRET:}
+    access-token-ttl: 15m
+  auth:
+    max-failed-logins: 5
+    lock-duration: 15m
+    refresh-token-ttl: 7d
+    password-reset-ttl: 30m
+  messaging:
+    provider: ${EF_MESSAGING_PROVIDER:kafka}
+    topic: invoice-processing
+    pubsub:
+      project-id: ${GCP_PROJECT_ID:}
+  storage:
+    provider: ${EF_STORAGE_PROVIDER:local}
+    local-dir: ${EF_STORAGE_LOCAL_DIR:./data/uploads}
+  worker-url: ${EF_WORKER_URL:}
+  outbox:
+    relay-interval: 1000
+  demo:
+    transient-failure-tax-ids: ${EF_DEMO_TRANSIENT_TAX_IDS:}
+    admin-email: ${EF_ADMIN_EMAIL:}
+    admin-password: ${EF_ADMIN_PASSWORD:}
+springdoc:
+  swagger-ui:
+    path: /swagger-ui.html

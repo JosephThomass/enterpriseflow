@@ -1,0 +1,12 @@
+{
+  "invoiceNumber": "INV-2026-BIG-001",
+  "invoiceDate": "2026-12-03",
+  "dueDate": "2027-01-02",
+  "currency": "INR",
+  "supplier": { "name": "Heavy Machinery Ltd", "taxId": "32FFFFH1111F1Z9", "email": "ar@heavy.example" },
+  "customer": { "name": "Kerala Traders", "taxId": "32BBBCB5678B1Z2" },
+  "lineItems": [ { "description": "CNC machine", "quantity": 1, "unitPrice": 1500000.00, "taxRate": 18 } ],
+  "subtotal": 1500000.00,
+  "taxAmount": 270000.00,
+  "totalAmount": 1770000.00
+}

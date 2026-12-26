@@ -20,9 +20,6 @@ enterpriseflow/
 │   │       ├── reporting/           ReportQueryService (native SQL aggregates)
 │   │       └── port/                TransactionEventPublisher, FileStorage, NotificationSender
 │   │   └── src/main/resources/db/migration/   V1__baseline.sql, V2__..., R__seed_roles.sql
-│   ├── ef-messaging-kafka/          Kafka adapter (publisher + listener + DLT)
-│   ├── ef-messaging-pubsub/         Pub/Sub adapter (publisher + push envelope decoder)
-│   ├── ef-storage/                  LocalFileStorage, GcsFileStorage
 │   ├── ef-api/                      Spring Boot app #1
 │   │   └── src/main/java/dev/enterpriseflow/api/
 │   │       ├── config/              Security (2 chains), CORS, OpenAPI, Jackson, Redis
@@ -55,5 +52,7 @@ enterpriseflow/
 ├── .env.example
 └── README.md
 ```
+
+Note: the messaging and storage adapters live inside the app that uses them (publishers in `ef-api/messaging`, consumers in `ef-worker/kafka` and `ef-worker/pubsub`, local file storage in `ef-core/storage`) rather than in separate Maven modules; `ef-core` still has no broker dependency.
 
 Package naming: `dev.enterpriseflow.*`. One controller per resource; services are interfaces + `Default*` implementations only where more than one implementation is realistic (ports), otherwise plain classes.

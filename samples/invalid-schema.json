@@ -1,0 +1,11 @@
+{
+  "invoiceNumber": "",
+  "invoiceDate": "2026-12-01",
+  "currency": "RUPEES",
+  "supplier": { "name": "Acme Supplies Pvt Ltd", "email": "not-an-email" },
+  "customer": { "name": "Kerala Traders" },
+  "lineItems": [],
+  "subtotal": 10.123,
+  "taxAmount": 1.00,
+  "totalAmount": 11.12
+}

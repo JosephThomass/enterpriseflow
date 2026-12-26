@@ -1,0 +1,8 @@
+invoiceNumber,invoiceDate,dueDate,currency,supplierName,supplierTaxId,supplierEmail,customerName,customerTaxId,lineDescription,quantity,unitPrice,taxRate,subtotal,taxAmount,totalAmount
+MIX-2001,2026-12-01,2026-12-31,INR,Acme Supplies Pvt Ltd,32AAACA1234A1Z5,billing@acme.example,Kerala Traders,32BBBCB5678B1Z2,Washers,200,1.50,18,300.00,54.00,354.00
+MIX-2002,2026-12-01,2026-12-31,INR,Acme Supplies Pvt Ltd,32AAACA1234A1Z5,billing@acme.example,Kerala Traders,32BBBCB5678B1Z2,Bolts,ten,12.50,18,125.00,22.50,147.50
+MIX-2003,2026-12-02,2026-12-31,INR,,32AAACA1234A1Z5,billing@acme.example,Kerala Traders,32BBBCB5678B1Z2,Rivets,10,5.00,18,50.00,9.00,59.00
+MIX-2004,2026-12-02,2026-12-31,INR,Acme Supplies Pvt Ltd,32AAACA1234A1Z5,billing@acme.example,Kerala Traders,32BBBCB5678B1Z2,Screws,10,5.00,18,50.00,9.00,99.00
+MIX-2005,2026-12-03,2026-12-31,JPY,Tokyo Parts KK,27EEEET7890E1Z4,sales@tokyoparts.example,Kerala Traders,32BBBCB5678B1Z2,Bearings,4,2500.00,10,10000.00,1000.00,11000.00
+MIX-2006,2026-12-04,2026-12-01,INR,Acme Supplies Pvt Ltd,32AAACA1234A1Z5,billing@acme.example,Kerala Traders,32BBBCB5678B1Z2,Springs,10,3.00,18,30.00,5.40,35.40
+MIX-2007,2026-12-04,2026-12-31,INR,Shady Supplies,29BLOCK0000X1Z5,x@shady.example,Kerala Traders,32BBBCB5678B1Z2,Cables,10,20.00,18,200.00,36.00,236.00
